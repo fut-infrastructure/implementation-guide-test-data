@@ -117,6 +117,7 @@ Alias: $practitioner-uid = urn:oid:0.9.2342.19200300.100.1.1
 Alias: $autreg = https://autregweb.sst.dk
 Alias: $profession-group = http://hl7.dk/fhir/core/CodeSystem/DkCoreProfessionGroupCodes
 Alias: $careteam-participant-role = http://ehealth.sundhed.dk/cs/careteam-participant-role
+Alias: $careteam-category = http://ehealth.sundhed.dk/cs/careteam-category
 // CarePlan.status, and the status recorded in each careplan statusHistory entry
 Alias: $request-status = http://hl7.org/fhir/request-status
 // Submitted measurements and responses

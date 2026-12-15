@@ -5,6 +5,7 @@
 // The output is committed, because the build.fhir.org auto-build runs no scripts. scripts/publish.sh
 // regenerates it before every build; the GitHub PR check runs --check, which fails if it is stale.
 // Reads the package from the FHIR cache, or downloads it from the registry when it is not cached.
+// A current or current$<branch> version is a CI build, so it always comes fresh from build.fhir.org.
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
@@ -16,6 +17,7 @@ const REPO = process.argv.slice(2).find(a => a !== '--check') || '.';
 const CORE = 'dk.ehealth.sundhed.fhir.ig.core';
 const IDS = ['ehealth-system', 'ehealth-program'];
 const REGISTRY = 'https://packages.fhir.org';
+const CI_BUILD = 'https://build.fhir.org/ig/fut-infrastructure/implementation-guide';
 
 function coreVersion() {
   const config = fs.readFileSync(path.join(REPO, 'sushi-config.yaml'), 'utf8');
@@ -45,6 +47,23 @@ function untar(buf) {
   return files;
 }
 
+function extract(version, tgz) {
+  const files = untar(zlib.gunzipSync(tgz));
+  return Object.fromEntries(IDS.map(id => {
+    const file = files[`package/CodeSystem-${id}.json`];
+    if (!file) throw new Error(`${CORE}#${version} has no CodeSystem-${id}.json`);
+    return [id, file.toString('utf8')];
+  }));
+}
+
+async function fromCiBuild(version) {
+  const branch = version.split('$')[1];
+  const url = `${CI_BUILD}${branch ? `/branches/${branch}` : ''}/package.tgz`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return extract(version, Buffer.from(await res.arrayBuffer()));
+}
+
 async function fromRegistry(version) {
   const meta = await fetch(`${REGISTRY}/${CORE}`, { headers: { accept: 'application/json' } });
   if (!meta.ok) throw new Error(`${REGISTRY}/${CORE}: HTTP ${meta.status}`);
@@ -55,12 +74,7 @@ async function fromRegistry(version) {
   const tgz = Buffer.from(await res.arrayBuffer());
   const sha1 = crypto.createHash('sha1').update(tgz).digest('hex');
   if (dist.shasum && sha1 !== dist.shasum) throw new Error(`${CORE}#${version}: shasum ${sha1}, registry says ${dist.shasum}`);
-  const files = untar(zlib.gunzipSync(tgz));
-  return Object.fromEntries(IDS.map(id => {
-    const file = files[`package/CodeSystem-${id}.json`];
-    if (!file) throw new Error(`${CORE}#${version} has no CodeSystem-${id}.json`);
-    return [id, file.toString('utf8')];
-  }));
+  return extract(version, tgz);
 }
 
 function render(version, json) {
@@ -92,8 +106,9 @@ function render(version, json) {
 
 (async () => {
   const version = coreVersion();
-  const cached = fromCache(version);
-  const json = cached || await fromRegistry(version);
+  const ci = /^current(\$|$)/.test(version);
+  const cached = !ci && fromCache(version);
+  const json = cached || await (ci ? fromCiBuild(version) : fromRegistry(version));
   const dir = path.join(REPO, 'input', 'fsh', 'generated');
   const file = path.join(dir, 'loader-codesystems.fsh');
   const fsh = render(version, json);
@@ -105,5 +120,5 @@ function render(version, json) {
   }
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(file, fsh);
-  console.log(`Wrote ${IDS.length} CodeSystems from ${CORE}#${version} (${cached ? 'package cache' : REGISTRY})`);
+  console.log(`Wrote ${IDS.length} CodeSystems from ${CORE}#${version} (${cached ? 'package cache' : ci ? CI_BUILD : REGISTRY})`);
 })().catch(e => { console.error(e.message); process.exit(1); });

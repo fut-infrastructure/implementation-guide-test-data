@@ -19,6 +19,7 @@ Description: "Stands in for the care team the scenario runs under. The loader su
 // dk-core requires a full URI here, so the scheme is part of the value.
 * identifier.value = "urn:uuid:${CARETEAM_UUID}"
 * status = #active
+* category = $careteam-category#general "Team for general, federated use"
 * name = "Telemedicinsk KOL-team"
 * period.start = "2025-01-01T00:00:00+01:00"
 * participant.role[0] = $careteam-participant-role#monitoring_adjuster "Monitoring adjuster"

@@ -12,6 +12,7 @@ Description: "The care team responsible for the COPD monitoring under telma."
 // dk-core requires a full URI here, so the scheme is part of the value.
 * identifier.value = "urn:uuid:a984eae9-1bbe-4c7e-989f-fa9096e38419"
 * status = #active
+* category = $careteam-category#general "Team for general, federated use"
 * name = "Telemedicinsk KOL-team - telma"
 * period.start = "2025-01-01T00:00:00+01:00"
 * participant.role[0] = $careteam-participant-role#monitoring_adjuster "Monitoring adjuster"

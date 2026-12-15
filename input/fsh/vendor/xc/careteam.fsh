@@ -12,6 +12,7 @@ Description: "The care team responsible for the COPD monitoring under fob."
 // dk-core requires a full URI here, so the scheme is part of the value.
 * identifier.value = "urn:uuid:5e7c232f-f94a-47f9-b792-2620caaed4ec"
 * status = #active
+* category = $careteam-category#general "Team for general, federated use"
 * name = "Telemedicinsk KOL-team - fob"
 * period.start = "2025-01-01T00:00:00+01:00"
 * participant.role[0] = $careteam-participant-role#monitoring_adjuster "Monitoring adjuster"
