@@ -9,9 +9,9 @@
 # which errors are expected and why, not as suppressions.
 #
 # EXPECTED ERRORS, NOT SUPPRESSIBLE. The last full run (network + terminology server, core IG
-# 11.0.1) reported 148 errors, which is exactly the 109 + 12 + 27 below and nothing else.
+# 12.0.0, IG Publisher 3.0.11) reported 667 errors, which is exactly the 541 + 61 + 60 + 5 below.
 #
-#  109x  Unknown code '${COEXISTENCE_TAG}' (108) / '${EHEALTH_PROGRAM}' (1)
+#  541x  Unknown code '${COEXISTENCE_TAG}' (540) / '${EHEALTH_PROGRAM}' (1)
 #        One COEXISTENCE_TAG per tagged resource, so this count grows with the dataset. Only the
 #        placeholder care team carries a programme code; the plan and its activities do not, and
 #        the one in practitioner-placeholder.name.given is a string, so neither draws a code error.
@@ -20,6 +20,19 @@
 #        only real programme codes (kpro, telma, fob, ...) and ehealth-system only xa, xb, xc, so
 #        there is no neutral code to use instead. Leaving the elements out would make the resources
 #        unloadable and hide the fact that a value has to be supplied.
+#
+#   61x  There are multiple resources with the same title
+#        The vendor copies (xa-xd) reuse the same titles. New check in IG Publisher 3.x. Fixable.
+#
+#   60x  The page skips a heading level: <h4> 'Investigations' follows <h2>
+#        ClinicalImpression narratives. New WCAG check in IG Publisher 3.x. Fixable.
+#
+#    5x  The link 'package.tgz' (and the four download zips) cannot be resolved
+#        Local builds only; build.fhir.org produces these files.
+#
+# NO LONGER SEEN — kept because it may come back with a different publisher version:
+#
+# The next two were gone in the first core IG 12.0.0 run.
 #
 #   12x  None of the codings provided are in the value set 'Activity Definition Code'
 #        ad-saturation, ad-pulse and their two extra-branch twins carry NPU codes (NPU03011,
@@ -52,8 +65,6 @@
 #        DO NOT "FIX" BY WRITING valueString: it would silence the message while contradicting the
 #        slice the core IG authors wrote, and an operator of '=' is a code, not free text. Report
 #        it against the 11.0.1 build instead; it should disappear when that is regenerated.
-#
-# NO LONGER SEEN — kept because it may come back with a different publisher version:
 #
 #    1x  The value provided ('text/markdown') was not found in the value set 'MimeType'
 #        A null-pointer inside the validator when there is no terminology client — the message
