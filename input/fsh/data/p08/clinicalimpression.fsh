@@ -32,7 +32,7 @@ Usage: #inline
 Instance: p08-cp1-ci-sat
 InstanceOf: ehealth-clinicalimpression
 Usage: #example
-Title: "Triage of saturation 96% — green"
+Title: "p08-cp1: Triage of saturation 96% — green"
 Description: "Triage result for the saturation submitted under the open episode. 96% is within every absolute range, so the finding is 'within reference range' and the overall assessment green."
 * insert TriageCI(p08, p08-eoc1,p08-cp1,p08-cp1-dc-sat, 2026-09-30T08:30:10+00:00)
 * contained[0] = p08-cp1-dc-sat
@@ -45,7 +45,7 @@ Description: "Triage result for the saturation submitted under the open episode.
 Instance: p08-cp1-ci-pulse
 InstanceOf: ehealth-clinicalimpression
 Usage: #example
-Title: "Triage of pulse 72/min — green"
+Title: "p08-cp1: Triage of pulse 72/min — green"
 Description: "Triage result for the pulse submitted under the open episode. 72/min falls between the low and high alarm ranges, so the finding is 'within reference range' and the overall assessment green."
 * insert TriageCI(p08, p08-eoc1,p08-cp1,p08-cp1-dc-pulse, 2026-09-30T08:30:10+00:00)
 * contained[0] = p08-cp1-dc-pulse
@@ -58,7 +58,7 @@ Description: "Triage result for the pulse submitted under the open episode. 72/m
 Instance: p08-cp1-ci-qr
 InstanceOf: ehealth-clinicalimpression
 Usage: #example
-Title: "Triage of the questionnaire response — yellow"
+Title: "p08-cp1: Triage of the questionnaire response — yellow"
 Description: "Triage result for the questionnaire response submitted under the open episode. 5 scored answers — 1 yellow, 4 green — so the overall assessment is yellow. Carries no description: the questionnaire rule does not set one."
 * insert TriageCI(p08, p08-eoc1,p08-cp1,p08-cp1-dc-qr, 2026-09-30T08:30:10+00:00)
 * contained[0] = p08-cp1-dc-qr

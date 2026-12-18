@@ -1,7 +1,7 @@
 Instance: p01-cp1
 InstanceOf: ehealth-careplan
 Usage: #example
-Title: "Care plan (completed)"
+Title: "p01: Care plan (completed)"
 Description: "The monitoring plan as delivered under the completed episode of care. Status completed, with the full status history and — following the environment's behaviour — a period that is left open."
 // PLACEHOLDER: the coexistence tag. See aliases.fsh.
 * meta.tag = $ehealth-system#"${COEXISTENCE_TAG}"
@@ -31,7 +31,7 @@ Description: "The monitoring plan as delivered under the completed episode of ca
 Instance: p01-cp2
 InstanceOf: ehealth-careplan
 Usage: #example
-Title: "Care plan (active)"
+Title: "p01: Care plan (active)"
 Description: "The monitoring plan as delivered under the open episode of care. Normally created by $apply, which would also create one ServiceRequest per activity."
 // PLACEHOLDER: the coexistence tag. See aliases.fsh.
 * meta.tag = $ehealth-system#"${COEXISTENCE_TAG}"

@@ -6,7 +6,7 @@
 Instance: p06-cp1-qr
 InstanceOf: ehealth-questionnaireresponse
 Usage: #example
-Title: "Questionnaire response, mild symptoms (completed episode)"
+Title: "p06-cp1: Questionnaire response, mild symptoms (completed episode)"
 Description: "A symptom questionnaire answered under the completed episode. 4 scored answers — 3 yellow, 1 green — so triage returns yellow and the resulting task is urgent."
 * insert SubmittedQR(p06, p06-eoc1,p06-cp1-sr-extra-questionnaire, 2026-01-22T08:30:00+00:00)
 * item[0].linkId = "1.2.208.176.7.200.2,02572a07-8923-4ea3-9ee9-f9aa10344379,ehealth.sundhed.dk"
@@ -30,7 +30,7 @@ Description: "A symptom questionnaire answered under the completed episode. 4 sc
 Instance: p06-cp2-qr
 InstanceOf: ehealth-questionnaireresponse
 Usage: #example
-Title: "Questionnaire response, no symptoms (open episode)"
+Title: "p06-cp2: Questionnaire response, no symptoms (open episode)"
 Description: "A symptom questionnaire answered under the open episode. 4 scored answers — 4 green — so triage returns green and the resulting task is routine."
 * insert SubmittedQR(p06, p06-eoc2,p06-cp2-sr-extra-questionnaire, 2026-09-30T08:30:00+00:00)
 * item[0].linkId = "1.2.208.176.7.200.2,02572a07-8923-4ea3-9ee9-f9aa10344379,ehealth.sundhed.dk"

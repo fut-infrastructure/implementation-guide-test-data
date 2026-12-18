@@ -9,7 +9,7 @@
 # which errors are expected and why, not as suppressions.
 #
 # EXPECTED ERRORS, NOT SUPPRESSIBLE. The last full run (network + terminology server, core IG
-# 12.0.0, IG Publisher 3.0.11) reported 667 errors, which is exactly the 541 + 61 + 60 + 5 below.
+# 12.0.0, IG Publisher 3.0.11) reported 601 errors: the placeholders and heading levels below.
 #
 #  541x  Unknown code '${COEXISTENCE_TAG}' (540) / '${EHEALTH_PROGRAM}' (1)
 #        One COEXISTENCE_TAG per tagged resource, so this count grows with the dataset. Only the
@@ -21,14 +21,9 @@
 #        there is no neutral code to use instead. Leaving the elements out would make the resources
 #        unloadable and hide the fact that a value has to be supplied.
 #
-#   61x  There are multiple resources with the same title
-#        The vendor copies (xa-xd) reuse the same titles. New check in IG Publisher 3.x. Fixable.
-#
 #   60x  The page skips a heading level: <h4> 'Investigations' follows <h2>
-#        ClinicalImpression narratives. New WCAG check in IG Publisher 3.x. Fixable.
-#
-#    5x  The link 'package.tgz' (and the four download zips) cannot be resolved
-#        Local builds only; build.fhir.org produces these files.
+#        In the narrative the IG Publisher itself generates for ClinicalImpression.investigation,
+#        so not fixable in the data. New WCAG check in IG Publisher 3.x.
 #
 # NO LONGER SEEN — kept because it may come back with a different publisher version:
 #

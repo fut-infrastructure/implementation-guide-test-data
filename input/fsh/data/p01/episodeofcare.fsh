@@ -1,7 +1,7 @@
 Instance: p01-eoc1
 InstanceOf: ehealth-episodeofcare
 Usage: #example
-Title: "Episode of care (completed)"
+Title: "p01: Episode of care (completed)"
 Description: "A completed episode of care for the same patient and the same COPD diagnosis, which ran for about four and a half months and closed well before the open one opened. Shows the closed period and the full status history that a finished episode carries."
 // PLACEHOLDER: the coexistence tag. See aliases.fsh.
 * meta.tag = $ehealth-system#"${COEXISTENCE_TAG}"
@@ -35,7 +35,7 @@ Description: "A completed episode of care for the same patient and the same COPD
 Instance: p01-eoc2
 InstanceOf: ehealth-episodeofcare
 Usage: #example
-Title: "Episode of care"
+Title: "p01: Episode of care"
 Description: "The open episode of care the monitoring plan is delivered under, addressing the COPD diagnosis."
 // PLACEHOLDER: the coexistence tag. See aliases.fsh.
 * meta.tag = $ehealth-system#"${COEXISTENCE_TAG}"

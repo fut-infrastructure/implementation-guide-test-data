@@ -6,7 +6,7 @@
 Instance: p09-cp1-sat
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Oxygen saturation 96% (open episode)"
+Title: "p09-cp1: Oxygen saturation 96% (open episode)"
 Description: "Oxygen saturation submitted against the unscheduled branch of the open episode's care plan. 96% is above every absolute range, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p09, p09-eoc1,p09-cp1-sr-extra-saturation, 2026-09-29T08:30:00+00:00)
 * insert ObsSaturationRanges
@@ -16,7 +16,7 @@ Description: "Oxygen saturation submitted against the unscheduled branch of the 
 Instance: p09-cp1-pulse
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Pulse 72/min (open episode)"
+Title: "p09-cp1: Pulse 72/min (open episode)"
 Description: "Pulse submitted against the unscheduled branch of the open episode's care plan. 72/min falls between the low and high ranges, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p09, p09-eoc1,p09-cp1-sr-extra-pulse, 2026-09-29T08:30:00+00:00)
 * insert ObsPulseRanges

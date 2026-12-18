@@ -226,7 +226,7 @@ for (const ep of episodes) {
   const tally = ['red', 'yellow', 'green'].map((c) => [c, scored.filter((s) => s.colour === c).length])
     .filter(([, n]) => n).map(([c, n]) => `${n} ${c}`).join(', ');
   qrLines.push(
-    `Title: "Questionnaire response, ${qrColour === 'green' ? 'no symptoms' : qrColour === 'yellow' ? 'mild symptoms' : 'exacerbation'} (${status} episode)"`,
+    `Title: "${ep.careplan}: Questionnaire response, ${qrColour === 'green' ? 'no symptoms' : qrColour === 'yellow' ? 'mild symptoms' : 'exacerbation'} (${status} episode)"`,
     `Description: "A symptom questionnaire answered under the ${status} episode. ${scored.length} scored answers — ${tally} — so triage returns ${qrColour} and the resulting task is ${PRIORITY[qrColour]}."`,
     ...body,
   );
@@ -241,7 +241,7 @@ for (const ep of episodes) {
     `Instance: ${ep.careplan}-ci-qr`,
     'InstanceOf: ehealth-clinicalimpression',
     'Usage: #example',
-    `Title: "Triage of the questionnaire response — ${qrColour}"`,
+    `Title: "${ep.careplan}: Triage of the questionnaire response — ${qrColour}"`,
     `Description: "Triage result for the questionnaire response submitted under the ${status} episode. ${scored.length} scored answers — ${tally} — so the overall assessment is ${qrColour}. Carries no description: the questionnaire rule does not set one."`,
     `* insert TriageCI(${ep.patient}, ${ep.id},${ep.careplan},${ep.careplan}-dc-qr, ${shift(at, 10)})`,
     `* contained[0] = ${ep.careplan}-dc-qr`,

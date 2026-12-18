@@ -6,7 +6,7 @@
 Instance: p09-cp1-qr
 InstanceOf: ehealth-questionnaireresponse
 Usage: #example
-Title: "Questionnaire response, no symptoms (open episode)"
+Title: "p09-cp1: Questionnaire response, no symptoms (open episode)"
 Description: "A symptom questionnaire answered under the open episode. 4 scored answers — 4 green — so triage returns green and the resulting task is routine."
 * insert SubmittedQR(p09, p09-eoc1,p09-cp1-sr-extra-questionnaire, 2026-09-29T08:30:00+00:00)
 * item[0].linkId = "1.2.208.176.7.200.2,02572a07-8923-4ea3-9ee9-f9aa10344379,ehealth.sundhed.dk"

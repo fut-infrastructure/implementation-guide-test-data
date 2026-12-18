@@ -6,7 +6,7 @@
 Instance: p08-cp1-task-sat
 InstanceOf: ehealth-task
 Usage: #example
-Title: "Assess saturation triage — routine"
+Title: "p08-cp1: Assess saturation triage — routine"
 Description: "Task for the green saturation result under the open episode. Priority routine, because triage returned green."
 * insert TriageTask(p08, p08-eoc1,p08-cp1,p08-cp1-ci-sat, routine, 2026-09-30T08:30:10+00:00)
 * description = "Måling til vurdering"
@@ -14,7 +14,7 @@ Description: "Task for the green saturation result under the open episode. Prior
 Instance: p08-cp1-task-pulse
 InstanceOf: ehealth-task
 Usage: #example
-Title: "Assess pulse triage — routine"
+Title: "p08-cp1: Assess pulse triage — routine"
 Description: "Task for the green pulse result under the open episode. Priority routine, because triage returned green."
 * insert TriageTask(p08, p08-eoc1,p08-cp1,p08-cp1-ci-pulse, routine, 2026-09-30T08:30:10+00:00)
 * description = "Måling til vurdering"
@@ -22,7 +22,7 @@ Description: "Task for the green pulse result under the open episode. Priority r
 Instance: p08-cp1-task-qr
 InstanceOf: ehealth-task
 Usage: #example
-Title: "Evaluate questionnaire response triage — urgent"
+Title: "p08-cp1: Evaluate questionnaire response triage — urgent"
 Description: "Task for the green questionnaire result under the open episode. Carries the questionnaire wording rather than the measurement wording."
 * insert TriageTask(p08, p08-eoc1,p08-cp1,p08-cp1-ci-qr, urgent, 2026-09-30T08:30:10+00:00)
 * description = "Spørgeskemabesvarelse til evaluering"

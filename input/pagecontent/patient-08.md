@@ -12,7 +12,7 @@ The episode everything patient-specific hangs off: the plan is delivered under i
 
 |Name|Description|
 |---|---|
-|[Episode of care 1 (active)](EpisodeOfCare-p08-eoc1.html)|An open episode of care, addressing the COPD diagnosis.|
+|[p08: Episode of care 1 (active)](EpisodeOfCare-p08-eoc1.html)|An open episode of care, addressing the COPD diagnosis.|
 
 ### Clinical.Care Provision
 
@@ -24,7 +24,7 @@ The plan definition as delivered to the patient, one per episode. Normally creat
 
 |Name|Description|
 |---|---|
-|[Care plan 1 (active)](CarePlan-p08-cp1.html)|The monitoring plan as delivered under episode of care 1.|
+|[p08: Care plan 1 (active)](CarePlan-p08-cp1.html)|The monitoring plan as delivered under episode of care 1.|
 
 #### ServiceRequests
 
@@ -32,20 +32,20 @@ One per activity of a care plan, created by $apply alongside it. A measurement o
 
 |Name|Description|
 |---|---|
-|[Closing (scheduled)](ServiceRequest-p08-cp1-sr-closing.html)|Guidance screen shown after the scheduled round is complete.|
-|[Head activity (extra)](ServiceRequest-p08-cp1-sr-extra-head.html)|The container for the unscheduled branch.|
-|[Pulse (extra)](ServiceRequest-p08-cp1-sr-extra-pulse.html)|The unscheduled pulse measurement, with the same four absolute reference ranges as the scheduled one.|
-|[Questionnaire (extra)](ServiceRequest-p08-cp1-sr-extra-questionnaire.html)|The unscheduled symptom questionnaire. This is the request a test questionnaire response is most easily submitted against, since it is not bound to a window.|
-|[Saturation and pulse device group (extra)](ServiceRequest-p08-cp1-sr-extra-sat-pulse.html)|Groups the unscheduled saturation and pulse measurements as one device group.|
-|[Oxygen saturation (extra)](ServiceRequest-p08-cp1-sr-extra-saturation.html)|The unscheduled oxygen saturation measurement, with the same absolute reference ranges as the scheduled one. A submission against this request can be made at any time.|
-|[Head activity (scheduled)](ServiceRequest-p08-cp1-sr-head.html)|The container for the scheduled branch. Nothing is submitted against it; it groups the activities below.|
-|[Introduction (scheduled)](ServiceRequest-p08-cp1-sr-intro.html)|Guidance screen shown at the start of the scheduled measurement round.|
-|[Pulse (scheduled)](ServiceRequest-p08-cp1-sr-pulse.html)|The scheduled pulse measurement. Carries four absolute reference ranges, so both a low and a high value triage red: red at or below 50/min and at or above 130/min, yellow in between.|
-|[Questionnaire (scheduled)](ServiceRequest-p08-cp1-sr-questionnaire.html)|The scheduled symptom questionnaire. A questionnaire response is submitted against this request and triaged on its answer significance.|
-|[Saturation and pulse device group (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse.html)|Groups the saturation and pulse measurements as one device group, so both are taken from the same device in one go.|
-|[Saturation and pulse introduction (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse-intro.html)|Guidance screen introducing the saturation and pulse measurements.|
-|[Saturation and pulse preparation (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse-prep.html)|Guidance screen telling the patient how to prepare before measuring.|
-|[Oxygen saturation (scheduled)](ServiceRequest-p08-cp1-sr-saturation.html)|The scheduled oxygen saturation measurement. Carries the absolute reference ranges its triage rule compares a submitted value against: red at or below 85%, yellow from 85% to 88%.|
+|[p08-cp1: Closing (scheduled)](ServiceRequest-p08-cp1-sr-closing.html)|Guidance screen shown after the scheduled round is complete.|
+|[p08-cp1: Head activity (extra)](ServiceRequest-p08-cp1-sr-extra-head.html)|The container for the unscheduled branch.|
+|[p08-cp1: Pulse (extra)](ServiceRequest-p08-cp1-sr-extra-pulse.html)|The unscheduled pulse measurement, with the same four absolute reference ranges as the scheduled one.|
+|[p08-cp1: Questionnaire (extra)](ServiceRequest-p08-cp1-sr-extra-questionnaire.html)|The unscheduled symptom questionnaire. This is the request a test questionnaire response is most easily submitted against, since it is not bound to a window.|
+|[p08-cp1: Saturation and pulse device group (extra)](ServiceRequest-p08-cp1-sr-extra-sat-pulse.html)|Groups the unscheduled saturation and pulse measurements as one device group.|
+|[p08-cp1: Oxygen saturation (extra)](ServiceRequest-p08-cp1-sr-extra-saturation.html)|The unscheduled oxygen saturation measurement, with the same absolute reference ranges as the scheduled one. A submission against this request can be made at any time.|
+|[p08-cp1: Head activity (scheduled)](ServiceRequest-p08-cp1-sr-head.html)|The container for the scheduled branch. Nothing is submitted against it; it groups the activities below.|
+|[p08-cp1: Introduction (scheduled)](ServiceRequest-p08-cp1-sr-intro.html)|Guidance screen shown at the start of the scheduled measurement round.|
+|[p08-cp1: Pulse (scheduled)](ServiceRequest-p08-cp1-sr-pulse.html)|The scheduled pulse measurement. Carries four absolute reference ranges, so both a low and a high value triage red: red at or below 50/min and at or above 130/min, yellow in between.|
+|[p08-cp1: Questionnaire (scheduled)](ServiceRequest-p08-cp1-sr-questionnaire.html)|The scheduled symptom questionnaire. A questionnaire response is submitted against this request and triaged on its answer significance.|
+|[p08-cp1: Saturation and pulse device group (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse.html)|Groups the saturation and pulse measurements as one device group, so both are taken from the same device in one go.|
+|[p08-cp1: Saturation and pulse introduction (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse-intro.html)|Guidance screen introducing the saturation and pulse measurements.|
+|[p08-cp1: Saturation and pulse preparation (scheduled)](ServiceRequest-p08-cp1-sr-sat-pulse-prep.html)|Guidance screen telling the patient how to prepare before measuring.|
+|[p08-cp1: Oxygen saturation (scheduled)](ServiceRequest-p08-cp1-sr-saturation.html)|The scheduled oxygen saturation measurement. Carries the absolute reference ranges its triage rule compares a submitted value against: red at or below 85%, yellow from 85% to 88%.|
 
 ### Clinical.Diagnostics
 
@@ -57,8 +57,8 @@ The measurements submitted, two per submission. Their values are chosen to produ
 
 |Name|Description|
 |---|---|
-|[Pulse 72/min (open episode)](Observation-p08-cp1-pulse.html)|Pulse submitted against the unscheduled branch of the open episode's care plan. 72/min falls between the low and high ranges, so triage returns green and the resulting task is routine.|
-|[Oxygen saturation 96% (open episode)](Observation-p08-cp1-sat.html)|Oxygen saturation submitted against the unscheduled branch of the open episode's care plan. 96% is above every absolute range, so triage returns green and the resulting task is routine.|
+|[p08-cp1: Pulse 72/min (open episode)](Observation-p08-cp1-pulse.html)|Pulse submitted against the unscheduled branch of the open episode's care plan. 72/min falls between the low and high ranges, so triage returns green and the resulting task is routine.|
+|[p08-cp1: Oxygen saturation 96% (open episode)](Observation-p08-cp1-sat.html)|Oxygen saturation submitted against the unscheduled branch of the open episode's care plan. 96% is above every absolute range, so triage returns green and the resulting task is routine.|
 
 #### QuestionnaireResponses
 
@@ -66,7 +66,7 @@ The questionnaire answered as part of each submission. The answers are chosen to
 
 |Name|Description|
 |---|---|
-|[Questionnaire response, mild symptoms (open episode)](QuestionnaireResponse-p08-cp1-qr.html)|A symptom questionnaire answered under the open episode. 5 scored answers — 1 yellow, 4 green — so triage returns yellow and the resulting task is urgent.|
+|[p08-cp1: Questionnaire response, mild symptoms (open episode)](QuestionnaireResponse-p08-cp1-qr.html)|A symptom questionnaire answered under the open episode. 5 scored answers — 1 yellow, 4 green — so triage returns yellow and the resulting task is urgent.|
 
 ### Clinical.Summary
 
@@ -78,7 +78,7 @@ The diagnosis the episode addresses, and the reason the plan is in place.
 
 |Name|Description|
 |---|---|
-|[Chronic obstructive pulmonary disease (episode 1)](Condition-p08-eoc1-cond.html)|The COPD diagnosis episode of care 1 addresses and the monitoring plan responds to.|
+|[p08: Chronic obstructive pulmonary disease (episode 1)](Condition-p08-eoc1-cond.html)|The COPD diagnosis episode of care 1 addresses and the monitoring plan responds to.|
 
 #### ClinicalImpressions
 
@@ -86,9 +86,9 @@ The triage result for each submitted resource. NOT loaded — automated processi
 
 |Name|Description|
 |---|---|
-|[Triage of pulse 72/min — green](ClinicalImpression-p08-cp1-ci-pulse.html)|Triage result for the pulse submitted under the open episode. 72/min falls between the low and high alarm ranges, so the finding is 'within reference range' and the overall assessment green.|
-|[Triage of the questionnaire response — yellow](ClinicalImpression-p08-cp1-ci-qr.html)|Triage result for the questionnaire response submitted under the open episode. 5 scored answers — 1 yellow, 4 green — so the overall assessment is yellow. Carries no description: the questionnaire rule does not set one.|
-|[Triage of saturation 96% — green](ClinicalImpression-p08-cp1-ci-sat.html)|Triage result for the saturation submitted under the open episode. 96% is within every absolute range, so the finding is 'within reference range' and the overall assessment green.|
+|[p08-cp1: Triage of pulse 72/min — green](ClinicalImpression-p08-cp1-ci-pulse.html)|Triage result for the pulse submitted under the open episode. 72/min falls between the low and high alarm ranges, so the finding is 'within reference range' and the overall assessment green.|
+|[p08-cp1: Triage of the questionnaire response — yellow](ClinicalImpression-p08-cp1-ci-qr.html)|Triage result for the questionnaire response submitted under the open episode. 5 scored answers — 1 yellow, 4 green — so the overall assessment is yellow. Carries no description: the questionnaire rule does not set one.|
+|[p08-cp1: Triage of saturation 96% — green](ClinicalImpression-p08-cp1-ci-sat.html)|Triage result for the saturation submitted under the open episode. 96% is within every absolute range, so the finding is 'within reference range' and the overall assessment green.|
 
 ### Foundation.Security
 
@@ -100,7 +100,7 @@ One per submission, naming the resources submitted together. This is what trigge
 
 |Name|Description|
 |---|---|
-|[Submission under the open episode](Provenance-p08-cp1-prov.html)|The submit record for the open episode: one questionnaire response and two observations, submitted together against the unscheduled branch. This is what triggers automated processing, which should triage all three green with routine tasks.|
+|[p08-cp1: Submission under the open episode](Provenance-p08-cp1-prov.html)|The submit record for the open episode: one questionnaire response and two observations, submitted together against the unscheduled branch. This is what triggers automated processing, which should triage all three green with routine tasks.|
 
 ### Base.Workflow
 
@@ -112,7 +112,7 @@ The assessment task raised with each triage result. NOT loaded either; its prior
 
 |Name|Description|
 |---|---|
-|[Assess pulse triage — routine](Task-p08-cp1-task-pulse.html)|Task for the green pulse result under the open episode. Priority routine, because triage returned green.|
-|[Evaluate questionnaire response triage — urgent](Task-p08-cp1-task-qr.html)|Task for the green questionnaire result under the open episode. Carries the questionnaire wording rather than the measurement wording.|
-|[Assess saturation triage — routine](Task-p08-cp1-task-sat.html)|Task for the green saturation result under the open episode. Priority routine, because triage returned green.|
+|[p08-cp1: Assess pulse triage — routine](Task-p08-cp1-task-pulse.html)|Task for the green pulse result under the open episode. Priority routine, because triage returned green.|
+|[p08-cp1: Evaluate questionnaire response triage — urgent](Task-p08-cp1-task-qr.html)|Task for the green questionnaire result under the open episode. Carries the questionnaire wording rather than the measurement wording.|
+|[p08-cp1: Assess saturation triage — routine](Task-p08-cp1-task-sat.html)|Task for the green saturation result under the open episode. Priority routine, because triage returned green.|
 

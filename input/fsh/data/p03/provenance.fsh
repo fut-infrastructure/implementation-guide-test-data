@@ -6,7 +6,7 @@
 Instance: p03-cp1-prov
 InstanceOf: ehealth-provenance
 Usage: #example
-Title: "Submission under the completed episode"
+Title: "p03-cp1: Submission under the completed episode"
 Description: "The submit record for the completed episode: one questionnaire response and two observations, submitted together against the unscheduled branch. This is what triggers automated processing, which should triage all three green with routine tasks."
 * insert SubmitProvenance(p03, p03-eoc1,p03-cp1-qr,p03-cp1-sat,p03-cp1-pulse,p03-cp1-sr-extra-questionnaire,p03-cp1-sr-extra-saturation,p03-cp1-sr-extra-pulse, 2025-10-23T08:30:05+00:00)
 
@@ -15,6 +15,6 @@ Description: "The submit record for the completed episode: one questionnaire res
 Instance: p03-cp2-prov
 InstanceOf: ehealth-provenance
 Usage: #example
-Title: "Submission under the open episode"
+Title: "p03-cp2: Submission under the open episode"
 Description: "The submit record for the open episode: one questionnaire response and two observations, submitted together against the unscheduled branch. This is what triggers automated processing, which should triage all three green with routine tasks."
 * insert SubmitProvenance(p03, p03-eoc2,p03-cp2-qr,p03-cp2-sat,p03-cp2-pulse,p03-cp2-sr-extra-questionnaire,p03-cp2-sr-extra-saturation,p03-cp2-sr-extra-pulse, 2026-09-29T08:30:05+00:00)

@@ -6,6 +6,6 @@
 Instance: p08-cp1-prov
 InstanceOf: ehealth-provenance
 Usage: #example
-Title: "Submission under the open episode"
+Title: "p08-cp1: Submission under the open episode"
 Description: "The submit record for the open episode: one questionnaire response and two observations, submitted together against the unscheduled branch. This is what triggers automated processing, which should triage all three green with routine tasks."
 * insert SubmitProvenance(p08, p08-eoc1,p08-cp1-qr,p08-cp1-sat,p08-cp1-pulse,p08-cp1-sr-extra-questionnaire,p08-cp1-sr-extra-saturation,p08-cp1-sr-extra-pulse, 2026-09-30T08:30:05+00:00)

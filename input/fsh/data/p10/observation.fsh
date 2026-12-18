@@ -6,7 +6,7 @@
 Instance: p10-cp1-sat
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Oxygen saturation 84% (open episode)"
+Title: "p10-cp1: Oxygen saturation 84% (open episode)"
 Description: "Oxygen saturation submitted under the open episode. 84% is at or below the red absolute range of 85%, so triage returns red and raises a task with priority asap."
 * insert SubmittedObs(p10, p10-eoc1,p10-cp1-sr-extra-saturation, 2026-09-30T10:00:00+00:00)
 * insert ObsSaturationRanges
@@ -16,7 +16,7 @@ Description: "Oxygen saturation submitted under the open episode. 84% is at or b
 Instance: p10-cp1-pulse
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Pulse 118/min (open episode)"
+Title: "p10-cp1: Pulse 118/min (open episode)"
 Description: "Pulse submitted under the open episode. 118/min falls in the upper yellow range of 110 to 130, so triage returns yellow and raises a task with priority urgent."
 * insert SubmittedObs(p10, p10-eoc1,p10-cp1-sr-extra-pulse, 2026-09-30T10:00:00+00:00)
 * insert ObsPulseRanges
@@ -28,7 +28,7 @@ Description: "Pulse submitted under the open episode. 118/min falls in the upper
 Instance: p10-cp2-sat
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Oxygen saturation 96% (open episode)"
+Title: "p10-cp2: Oxygen saturation 96% (open episode)"
 Description: "Oxygen saturation submitted against the unscheduled branch of the open episode's care plan. 96% is above every absolute range, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p10, p10-eoc2,p10-cp2-sr-extra-saturation, 2026-09-29T08:30:00+00:00)
 * insert ObsSaturationRanges
@@ -38,7 +38,7 @@ Description: "Oxygen saturation submitted against the unscheduled branch of the 
 Instance: p10-cp2-pulse
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Pulse 72/min (open episode)"
+Title: "p10-cp2: Pulse 72/min (open episode)"
 Description: "Pulse submitted against the unscheduled branch of the open episode's care plan. 72/min falls between the low and high ranges, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p10, p10-eoc2,p10-cp2-sr-extra-pulse, 2026-09-29T08:30:00+00:00)
 * insert ObsPulseRanges
@@ -52,7 +52,7 @@ Description: "Pulse submitted against the unscheduled branch of the open episode
 Instance: p10-cp3-sat
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Oxygen saturation 84% (open episode)"
+Title: "p10-cp3: Oxygen saturation 84% (open episode)"
 Description: "Oxygen saturation submitted under the open episode. 84% is at or below the red absolute range of 85%, so triage returns red and raises a task with priority asap."
 * insert SubmittedObs(p10, p10-eoc3,p10-cp3-sr-extra-saturation, 2026-09-30T10:00:00+00:00)
 * insert ObsSaturationRanges
@@ -62,7 +62,7 @@ Description: "Oxygen saturation submitted under the open episode. 84% is at or b
 Instance: p10-cp3-pulse
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Pulse 118/min (open episode)"
+Title: "p10-cp3: Pulse 118/min (open episode)"
 Description: "Pulse submitted under the open episode. 118/min falls in the upper yellow range of 110 to 130, so triage returns yellow and raises a task with priority urgent."
 * insert SubmittedObs(p10, p10-eoc3,p10-cp3-sr-extra-pulse, 2026-09-30T10:00:00+00:00)
 * insert ObsPulseRanges
@@ -74,7 +74,7 @@ Description: "Pulse submitted under the open episode. 118/min falls in the upper
 Instance: p10-cp4-sat
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Oxygen saturation 96% (open episode)"
+Title: "p10-cp4: Oxygen saturation 96% (open episode)"
 Description: "Oxygen saturation submitted against the unscheduled branch of the open episode's care plan. 96% is above every absolute range, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p10, p10-eoc4,p10-cp4-sr-extra-saturation, 2026-09-29T08:30:00+00:00)
 * insert ObsSaturationRanges
@@ -84,7 +84,7 @@ Description: "Oxygen saturation submitted against the unscheduled branch of the 
 Instance: p10-cp4-pulse
 InstanceOf: ehealth-observation
 Usage: #example
-Title: "Pulse 72/min (open episode)"
+Title: "p10-cp4: Pulse 72/min (open episode)"
 Description: "Pulse submitted against the unscheduled branch of the open episode's care plan. 72/min falls between the low and high ranges, so triage returns green and the resulting task is routine."
 * insert SubmittedObs(p10, p10-eoc4,p10-cp4-sr-extra-pulse, 2026-09-29T08:30:00+00:00)
 * insert ObsPulseRanges
